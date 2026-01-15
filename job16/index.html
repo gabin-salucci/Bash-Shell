@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="refresh" content="30">
+    <title>Challenge Triple A - Dashboard Monitoring</title>
+    <link rel="stylesheet" href="template.css">
+</head>
+<body>
+    <header>
+        <h1>Dashboard de Monitoring Système</h1>
+        <p class="timestamp">Dernière maj : 2026-01-15 09:43:45</p>
+    </header>
+
+    <main>
+        <!-- Système -->
+        <section class="card">
+            <h2> Informations Système</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <span class="label">Nom de la machine :</span>
+                    <span class="value">debian-b0750211</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Système d'exploitation :</span>
+                    <span class="value">Linux 6.12.57+deb13-amd64</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Distribution :</span>
+                    <span class="value">Debian GNU/Linux 13 (trixie)</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Démarré le :</span>
+                    <span class="value">2026-01-12 08:54</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Uptime :</span>
+                    <span class="value">12 hours, 0 minutes</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Utilisateurs connectés :</span>
+                    <span class="value">1</span>
+                </div>
+            </div>
+        </section>
+
+        <!--CPU -->
+        <section class="card">
+            <h2>Processeur (CPU)</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <span class="label">Coeurs physiques :</span>
+                    <span class="value">2</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Threads logiques :</span>
+                    <span class="value">2</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Fréquence actuelle :</span>
+                    <span class="value">3686 MHz</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Fréquence maximale :</span>
+                    <span class="value">3686 MHz</span>
+                </div>
+            </div>
+            
+            <div class="metric">
+                <h3>Utilisation Globale</h3>
+                <div class="progress-bar">
+                    <div class="progress-fill status-good" style="width: 4,5%">
+                        4,5%
+                    </div>
+                </div>
+            </div>
+
+            <div class="metric">
+                <h3>Utilisation par Cœur</h3>
+                <div class="cpu-cores-container">
+                    2
+                </div>
+            </div>
+
+            <div class="metric">
+                <h3>Charge Système (Load Average)</h3>
+                <div class="load-average">
+                    <div class="load-item">
+                        <span class="load-label">1 min</span>
+                        <span class="load-value">042</span>
+                    </div>
+                    <div class="load-item">
+                        <span class="load-label">5 min</span>
+                        <span class="load-value">076</span>
+                    </div>
+                    <div class="load-item">
+                        <span class="load-label">15 min</span>
+                        <span class="load-value">048</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--Mémoire -->
+        <section class="card">
+            <h2> Mémoire (RAM)</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <span class="label">Mémoire totale :</span>
+                    <span class="value">1 GB</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Mémoire utilisée :</span>
+                    <span class="value">0 GB</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Mémoire disponible :</span>
+                    <span class="value">1 GB</span>
+                </div>
+            </div>
+            
+            <div class="metric">
+                <h3>Utilisation de la RAM</h3>
+                <div class="progress-bar">
+                    <div class="progress-fill status-good" style="width: 37,4%">
+                        37,4%
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--Réseau -->
+        <section class="card">
+            <h2>Réseau</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <span class="label">Adresse IP principale :</span>
+                    <span class="value">192.168.139.135</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process-->
+        <section class="card">
+            <h2>Processus Actifs</h2>
+            <div class="processes-grid">
+                <div class="process-category">
+                    <h3>Top 3 - Utilisation CPU</h3>
+                    <div class="process-list">
+                        
+<div class="process-item"><span class="process-rank">#1</span><span class="process-name">ps</span><span class="process-value">300%</span></div>
+<div class="process-item"><span class="process-rank">#2</span><span class="process-name">/usr/bin/mate-terminal</span><span class="process-value">2.0%</span></div>
+<div class="process-item"><span class="process-rank">#3</span><span class="process-name">/bin/bash</span><span class="process-value">0.7%</span></div>
+                    </div>
+                </div>
+                <div class="process-category">
+                    <h3>Top 3 - Utilisation RAM</h3>
+                    <div class="process-list">
+                        
+<div class="process-item"><span class="process-rank">#1</span><span class="process-name">/usr/lib/xorg/Xorg</span><span class="process-value">8.9%</span></div>
+<div class="process-item"><span class="process-rank">#2</span><span class="process-name">/usr/bin/caja</span><span class="process-value">4.4%</span></div>
+<div class="process-item"><span class="process-rank">#3</span><span class="process-name">/usr/bin/mate-terminal</span><span class="process-value">2.3%</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fichiers -->
+        <section class="card">
+            <h2>Analyse des Fichiers</h2>
+            <div class="info-item">
+                <span class="label">Nombre total de fichiers analysés :</span>
+                <span class="value">11004</span>
+            </div>
+            <div class="file-stats">
+                
+<div class="file-stat">
+    <span class="file-ext">.txt</span>
+    <span class="file-count">17 fichiers</span>
+    <span class="file-percent">(.15%)</span>
+</div>
+<div class="file-stat">
+    <span class="file-ext">.py</span>
+    <span class="file-count">1 fichiers</span>
+    <span class="file-percent">(0%)</span>
+</div>
+<div class="file-stat">
+    <span class="file-ext">.pdf</span>
+    <span class="file-count">0 fichiers</span>
+    <span class="file-percent">(0%)</span>
+</div>
+<div class="file-stat">
+    <span class="file-ext">.jpg</span>
+    <span class="file-count">0 fichiers</span>
+    <span class="file-percent">(0%)</span>
+</div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Challenge Triple A - Généré automatiquement le 2026-01-15 09:43:45</p>
+        <p>Rafraîchissement automatique toutes les 30 secondes</p>
+    </footer>
+</body>
+</html>
